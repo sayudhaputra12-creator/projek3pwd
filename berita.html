@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>Universitas Burung Kakaktua</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', Arial, sans-serif;
+                margin: 0;
+                background-color: #f5f7fa;
+                color: #333;
+                }
+
+                header {
+                background-color: #003366;
+                color: white;
+                text-align: center;
+                padding: 30px 0;
+                }
+
+                header h1 {
+                margin: 0;
+                font-size: 28px;
+                }
+
+                header p {
+                margin: 5px 0 0;
+                font-style: italic;
+                font-size: 16px;
+                }
+
+                main {
+                max-width: 1100px;
+                margin: 30px auto;
+                padding: 0 20px;
+                }
+
+                .berita-utama {
+                display: flex;
+                flex-wrap: wrap;
+                background-color: white;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                margin-bottom: 30px;
+                overflow: hidden;
+                }
+
+                .berita-utama img {
+                width: 100%;
+                max-width: 500px;
+                object-fit: cover;
+                }
+
+                .isi-utama {
+                padding: 20px;
+                flex: 1;
+                min-width: 300px;
+                }
+
+                .isi-utama h2 {
+                color: #003366;
+                margin-top: 0;
+                }
+
+                .isi-utama p {
+                line-height: 1.6;
+                }
+
+                .tanggal {
+                font-size: 13px;
+                color: gray;
+                margin-bottom: 10px;
+                }
+
+                .daftar-berita {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 20px;
+                }
+
+                .card {
+                background-color: white;
+                border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+                overflow: hidden;
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+                }
+
+                .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+                }
+
+                .card img {
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+                }
+
+                .card-content {
+                padding: 15px;
+                }
+
+                .card-content h3 {
+                margin: 0;
+                color: #003366;
+                font-size: 18px;
+                }
+
+                .card-content p {
+                font-size: 14px;
+                color: #555;
+                line-height: 1.5;
+                margin-top: 10px;
+                }
+
+                footer {
+                background-color: #003366;
+                color: white;
+                text-align: center;
+                padding: 15px 0;
+                margin-top: 40px;
+                }
+
+                @media (max-width: 768px) {
+                .berita-utama {
+                    flex-direction: column;
+                }
+                .berita-utama img {
+                    max-width: 100%;
+                }
+                }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <table width="100%">
+                <tr>
+                    <td>
+                        <h1><font color="blue">Universitas Burung Kakaktua</font></h1>
+                        <p><b><font color="orange">Mengembangkan Generasi Emas Indonesia</font></b></p>
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+        <nav>
+            <table width="100%" bgcolor="cyan" cellpadding="10" cellspacing="0">
+                <tr align="center">
+                    <td><a href="index.html"><b>Home</b></a></td>
+                </tr>
+            </table>
+        </nav>
+    
+        <main>
+    <!-- BERITA UTAMA -->
+    <section class="berita-utama">
+      <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="Wisuda Mahasiswa UTN">
+      <div class="isi-utama">
+        <h2>UBK Gelar Wisuda ke-20 Secara Hybrid</h2>
+        <p class="tanggal">5 Oktober 2025</p>
+        <p>
+          Universitas Burung Kakaktua (UBK) menyelenggarakan wisuda ke-20 dengan konsep hybrid di Aula Nusantara. 
+          Sebanyak 1.200 wisudawan dari berbagai fakultas mengikuti acara secara daring dan luring. 
+          Rektor UBK, Prof. Dr. Siti Rahmawati, dalam sambutannya menyampaikan pentingnya adaptasi digital di dunia kerja dan akademik.
+        </p>
+        <p>
+          Acara ini juga dihadiri oleh beberapa tokoh pendidikan nasional dan dimeriahkan oleh penampilan paduan suara mahasiswa. 
+          “Wisuda ini bukan akhir, melainkan awal dari perjalanan panjang untuk berkontribusi bagi bangsa,” tutur Prof. Siti.
+        </p>
+      </div>
+    </section>
+
+    <!-- DAFTAR BERITA LAINNYA -->
+    <section class="daftar-berita">
+      <!-- BERITA 1 -->
+      <div class="card">
+        <img src="https://news.uad.ac.id/wp-content/uploads/Derly-Syahputra-Mahasiswa-PBI-Universitas-Ahmad-Dahlan-UAD-saat-Menerima-Penghargaan-Juara-I-dalam-Lomba-Digital-Poster-se-DIY-Dok.-Eka.jpg" alt="Riset AI">
+        <div class="card-content">
+          <h3>Mahasiswa UBK Raih Juara 1 Kompetisi Riset AI Nasional</h3>
+          <p class="tanggal">1 Oktober 2025</p>
+          <p>
+            Tim mahasiswa dari Fakultas Teknologi Informasi ubk berhasil meraih Juara 1 dalam ajang Kompetisi 
+            Riset Artificial Intelligence tingkat nasional. Proyek mereka berfokus pada penerapan AI 
+            untuk mendeteksi penyakit tanaman secara otomatis menggunakan citra daun.
+          </p>
+        </div>
+      </div>
+
+      <!-- BERITA 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=800&q=80" alt="Kuliah Umum">
+        <div class="card-content">
+          <h3>UBK Gelar Kuliah Umum Bersama CEO Startup Teknologi</h3>
+          <p class="tanggal">28 September 2025</p>
+          <p>
+            Dalam rangka memperluas wawasan mahasiswa, ubk menghadirkan CEO dari startup teknologi ternama 
+            untuk memberikan kuliah umum tentang “Membangun Karier di Era Digital”. 
+            Acara ini disambut antusias oleh lebih dari 500 peserta dari berbagai fakultas.
+          </p>
+        </div>
+      </div>
+
+      <!-- BERITA 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80" alt="Beasiswa UTN">
+        <div class="card-content">
+          <h3>UBK Buka Program Beasiswa Prestasi 2026</h3>
+          <p class="tanggal">20 September 2025</p>
+          <p>
+            Universitas Burung Kakaktua kembali membuka pendaftaran Beasiswa Prestasi tahun 2026 bagi calon mahasiswa baru 
+            berprestasi akademik maupun non-akademik. Program ini bertujuan untuk memberikan kesempatan belajar 
+            bagi generasi muda berpotensi di seluruh Indonesia.
+          </p>
+        </div>
+      </div>
+
+      <!-- BERITA 4 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Pengabdian Masyarakat">
+        <div class="card-content">
+          <h3>Dosen dan Mahasiswa UBK Laksanakan Pengabdian di Desa Binaan</h3>
+          <p class="tanggal">15 September 2025</p>
+          <p>
+            Sebagai bentuk Tri Dharma Perguruan Tinggi, tim dosen dan mahasiswa UBK melaksanakan kegiatan 
+            pengabdian masyarakat di Desa Sumberrejo. Kegiatan ini mencakup pelatihan digital marketing 
+            untuk UMKM serta penyuluhan literasi digital bagi pelajar setempat.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+        <footer align="center">
+            <p>Created by: Cleta Sayudha Riqueza Putra | NIM: A12.2024.071</p>
+        </footer>
+    </body>
+</html>

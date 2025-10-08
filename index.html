@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>Universitas Burung Kakaktua</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', Arial, sans-serif;
+                margin: 0;
+                background-color: #f5f7fa;
+                color: #333;
+                }
+
+                header {
+                background-color: #003366;
+                color: white;
+                text-align: center;
+                padding: 30px 0;
+                }
+
+                header h1 {
+                margin: 0;
+                font-size: 28px;
+                }
+
+                header p {
+                margin: 5px 0 0;
+                font-style: italic;
+                font-size: 16px;
+                }
+
+                main {
+                max-width: 1100px;
+                margin: 30px auto;
+                padding: 0 20px;
+                }
+
+                .berita-utama {
+                display: flex;
+                flex-wrap: wrap;
+                background-color: white;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                margin-bottom: 30px;
+                overflow: hidden;
+                }
+
+                .berita-utama img {
+                width: 100%;
+                max-width: 500px;
+                object-fit: cover;
+                }
+
+                .isi-utama {
+                padding: 20px;
+                flex: 1;
+                min-width: 300px;
+                }
+
+                .isi-utama h2 {
+                color: #003366;
+                margin-top: 0;
+                }
+
+                .isi-utama p {
+                line-height: 1.6;
+                }
+
+                .tanggal {
+                font-size: 13px;
+                color: gray;
+                margin-bottom: 10px;
+                }
+
+                .daftar-berita {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 20px;
+                }
+
+                .card {
+                background-color: white;
+                border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+                overflow: hidden;
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+                }
+
+                .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+                }
+
+                .card img {
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+                }
+
+                .card-content {
+                padding: 15px;
+                }
+
+                .card-content h3 {
+                margin: 0;
+                color: #003366;
+                font-size: 18px;
+                }
+
+                .card-content p {
+                font-size: 14px;
+                color: #555;
+                line-height: 1.5;
+                margin-top: 10px;
+                }
+
+                footer {
+                background-color: #003366;
+                color: white;
+                text-align: center;
+                padding: 15px 0;
+                margin-top: 40px;
+                }
+
+                @media (max-width: 768px) {
+                .berita-utama {
+                    flex-direction: column;
+                }
+                .berita-utama img {
+                    max-width: 100%;
+                }
+                }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <table width="100%">
+                <tr>
+                    <td>
+                        <h1><font color="blue">Universitas Burung Kakaktua</font></h1>
+                        <p><b><font color="orange">Mengembangkan Generasi Emas Indonesia</font></b></p>
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+        <nav>
+            <table width="100%" bgcolor="cyan" cellpadding="10" cellspacing="0">
+                <tr align="center">
+                    <td><a href="#profil"><b>Profil</b></a></td>
+                    <td><a href="#fakultasprodi"><b>Fakultas & Program Studi</b></a></td>
+                    <td><a href="#pendaftaran"><b>Pendaftaran Mahasiswa Baru</b></a></td>
+                    <td><a href="konsultasi.html"><b>Konsultasi</b></a></td>
+                    <td><a href="berita.html"><b>Berita</b></a></td>
+                </tr>
+            </table>
+        </nav>
+
+        <main>
+            <section id="profil">
+                <h2>Profil Universitas</h2>
+                <p align="justify">
+                   Universitas Burung Kakaktua merupakan salah satu universitas terbaik di Semarang. Dengan berbagai
+                   pilihan fakultas dan program studi, kami siap membantu anda mencapai masa depan yang cerah. Universitas 
+                   Burung Kakaktua juga memiliki ratusan dosen profesional. Dengan lulusan universitas ternama
+                   menjamin efektivitas dalam hal mengajar. Dengan biaya yang rendah tetapi anda tetap bisa
+                   merasakan metode belajar seperti universitas unggul.
+                </p>
+                <p align="justify">
+                    Dengan motto <b>"Inovasi untuk Negeri"</b>, UBK berfokus pada pembelajaran berbasis riset dan pengabdian masyarakat. 
+                    Kampus ini memiliki fasilitas modern, lingkungan akademik yang kondusif, serta dosen berpengalaman di bidangnya.
+                </p>
+                <br><a href="#top">Kembali ke Atas</a>
+            </section>
+
+            <section id="fakultasprodi">
+                <h2>Fakultas dan Program Studi</h2>
+                <p>UBK memiliki berbagai fakultas dan program studi unggulan, di antaranya:</p>
+                    <ul>
+                        <li><b>Fakultas Teknologi Informasi</b>
+                        <ul>
+                            <li>Sistem Informasi</li>
+                            <li>Informatika</li>
+                            <li>Teknologi Komputer</li>
+                        </ul>
+                        </li>
+                        <li><b>Fakultas Ekonomi dan Bisnis</b>
+                        <ul>
+                            <li>Manajemen</li>
+                            <li>Akuntansi</li>
+                            <li>Kewirausahaan</li>
+                        </ul>
+                        </li>
+                        <li><b>Fakultas Sains dan Teknik</b>
+                        <ul>
+                            <li>Teknik Industri</li>
+                            <li>Teknik Lingkungan</li>
+                            <li>Teknik Sipil</li>
+                        </ul>
+                        </li>
+                    </ul>
+                <br><a href="#top">Kembali ke Atas</a>
+            </section>
+
+            <section id="pendaftaran">
+                <h2>Pendaftaran</h2>
+                <p>
+                    Penerimaan mahasiswa baru UBK dilakukan secara online maupun langsung di kampus. 
+                    Calon mahasiswa dapat mengikuti beberapa jalur seleksi seperti Jalur Prestasi, Jalur Tes, dan Beasiswa.
+                </p>
+                <h3>Persyaratan Umum:</h3>
+                <ul>
+                    <li>Lulusan SMA/SMK/sederajat</li>
+                    <li>Fotokopi ijazah dan nilai rapor</li>
+                    <li>Pas foto terbaru ukuran 3x4</li>
+                </ul>
+                <p>
+                    Informasi lebih lanjut dapat diakses melalui <a href="berita.html"><b>Berita</b></a> 
+                    atau hubungi Panitia PMB di nomor 0211234567.
+                </p>
+                <br><a href="#top">Kembali ke Atas</a>
+            </section>
+        </main>
+
+        <footer align="center">
+            <p>Created by: Cleta Sayudha Riqueza Putra | NIM: A12.2024.071</p>
+        </footer>
+    </body>

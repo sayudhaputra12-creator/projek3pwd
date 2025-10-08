@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>Universitas Burung Kakaktua</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', Arial, sans-serif;
+                margin: 0;
+                background-color: #f5f7fa;
+                color: #333;
+                }
+
+                header {
+                background-color: #003366;
+                color: white;
+                text-align: center;
+                padding: 30px 0;
+                }
+
+                header h1 {
+                margin: 0;
+                font-size: 28px;
+                }
+
+                header p {
+                margin: 5px 0 0;
+                font-style: italic;
+                font-size: 16px;
+                }
+
+                main {
+                max-width: 1100px;
+                margin: 30px auto;
+                padding: 0 20px;
+                }
+
+                .berita-utama {
+                display: flex;
+                flex-wrap: wrap;
+                background-color: white;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                margin-bottom: 30px;
+                overflow: hidden;
+                }
+
+                .berita-utama img {
+                width: 100%;
+                max-width: 500px;
+                object-fit: cover;
+                }
+
+                .isi-utama {
+                padding: 20px;
+                flex: 1;
+                min-width: 300px;
+                }
+
+                .isi-utama h2 {
+                color: #003366;
+                margin-top: 0;
+                }
+
+                .isi-utama p {
+                line-height: 1.6;
+                }
+
+                .tanggal {
+                font-size: 13px;
+                color: gray;
+                margin-bottom: 10px;
+                }
+
+                .daftar-berita {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 20px;
+                }
+
+                .card {
+                background-color: white;
+                border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+                overflow: hidden;
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+                }
+
+                .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+                }
+
+                .card img {
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+                }
+
+                .card-content {
+                padding: 15px;
+                }
+
+                .card-content h3 {
+                margin: 0;
+                color: #003366;
+                font-size: 18px;
+                }
+
+                .card-content p {
+                font-size: 14px;
+                color: #555;
+                line-height: 1.5;
+                margin-top: 10px;
+                }
+
+                footer {
+                background-color: #003366;
+                color: white;
+                text-align: center;
+                padding: 15px 0;
+                margin-top: 40px;
+                }
+
+                @media (max-width: 768px) {
+                .berita-utama {
+                    flex-direction: column;
+                }
+                .berita-utama img {
+                    max-width: 100%;
+                }
+                }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <table width="100%">
+                <tr>
+                    <td>
+                        <h1><font color="blue">Universitas Burung Kakaktua</font></h1>
+                        <p><b><font color="orange">Mengembangkan Generasi Emas Indonesia</font></b></p>
+                    </td>
+                </tr>
+            </table>
+        </header>
+
+        <nav>
+            <table width="100%" bgcolor="cyan" cellpadding="10" cellspacing="0">
+                <tr align="center">
+                    <td><a href="index.html"><b>Home</b></a></td>
+                </tr>
+            </table>
+        </nav>
+
+        <header>
+            <h1>Form Konsultasi untuk Civitas Akademik</h1>
+            <p>Universitas Burung Kakaktua</p>
+        </header>
+
+        <main>
+    <section class="form-section">
+      <h2>Formulir Konsultasi Online</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="nama">Nama Lengkap:</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+        </div>
+
+        <div>
+          <label for="nim">NIM:</label>
+          <input type="text" id="nim" name="nim" placeholder="Masukkan NIM Anda" required>
+        </div>
+
+        <div>
+          <label for="email">Alamat Email:</label>
+          <input type="email" id="email" name="email" placeholder="Masukkan email aktif Anda" required>
+        </div>
+
+        <div>
+          <label for="topik">Topik Konsultasi:</label>
+          <select id="topik" name="topik" required>
+            <option value="">-- Pilih Topik --</option>
+            <option value="akademik">Konsultasi Akademik</option>
+            <option value="keuangan">Konsultasi Keuangan</option>
+            <option value="karier">Konsultasi Karier</option>
+            <option value="beasiswa">Konsultasi Beasiswa</option>
+            <option value="lainnya">Lainnya</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Jenis Konsultasi:</label>
+          <div class="radio-group">
+            <label><input type="radio" name="jenis" value="online" required> Online</label>
+            <label><input type="radio" name="jenis" value="tatap muka" required> Tatap Muka</label>
+          </div>
+        </div>
+
+        <div>
+          <label for="tanggal">Tanggal Konsultasi yang Diinginkan:</label>
+          <input type="date" id="tanggal" name="tanggal" required>
+        </div>
+
+        <div>
+          <label for="pesan">Pesan atau Pertanyaan:</label>
+          <textarea id="pesan" name="pesan" placeholder="Tuliskan pesan atau permasalahan yang ingin dikonsultasikan..." required></textarea>
+        </div>
+
+        <div class="checkbox">
+          <input type="checkbox" id="persetujuan" required>
+          <label for="persetujuan">Saya menyetujui bahwa data yang saya kirimkan benar dan akan digunakan untuk keperluan administrasi universitas.</label>
+        </div>
+
+        <button type="submit">Kirim Konsultasi</button>
+      </form>
+    </section>
+
+    <section class="info-section">
+      <h3>Informasi Layanan Konsultasi</h3>
+      <p>Berikut informasi tambahan mengenai waktu layanan, kontak, dan lokasi untuk konsultasi mahasiswa Universitas Burung Kakaktua:</p>
+
+      <div class="info-content">
+        <div class="card">
+          <h4>Jadwal Pelayanan</h4>
+          <p>Senin - Jumat: 08.00 - 16.00 WIB</p>
+          <p>Sabtu: 08.00 - 12.00 WIB</p>
+          <p>Minggu dan Hari Libur: Tutup</p>
+        </div>
+
+        <div class="card">
+          <h4>Kontak Layanan</h4>
+          <p>📧 Email: konsultasi@ubk.ac.id</p>
+          <p>📞 Telepon: (021) 123-4567</p>
+          <p>📱 WhatsApp: 0812-3456-7890</p>
+        </div>
+
+        <div class="card">
+          <h4>Alamat Kantor Konsultasi</h4>
+          <p>Gedung Rektorat Lt. 2, Universitas Burung Kakaktua</p>
+          <p>Jl. Merdeka No. 45, Semarang, Jawa Tengah</p>
+          <p>Kode Pos: 50123</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+        <footer align="center">
+            <p>Created by: Cleta Sayudha Riqueza Putra | NIM: A12.2024.071</p>
+        </footer>
+
+    </body>
+</html>
